@@ -99,6 +99,7 @@ wealth-in-poetry-research/
 │   ├── tested.md       # 负面结果账本（含社区已做的扫描）
 │   ├── DIRECTIONS.md   # 所有试过的方向逐条清单
 │   ├── SOURCES.md      # 原文/社区/链上参考资料
+│   ├── REVIEW-2026-12-27.md  # 全文复盘：电话法贪心规则复核 + GPS「2位经度」结构约束 + 金额8位数字疑点
 │   └── conversation-log.md   # 整个研究过程的完整对话记录（已抹去个人凭据）
 └── research/
     ├── *.py            # 35 个扫描脚本（见下表）
