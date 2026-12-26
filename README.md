@@ -93,22 +93,28 @@ GPS 例套全文有 2 个槽位没有合法 BIP39 词可选；例 2 的助记词
 ```
 wealth-in-poetry-research/
 ├── README.md
+├── data/               # 全部中间候选池（*.survivors.txt / *.s5.txt），gzip 压缩，附 sha256 清单
 ├── docs/
 │   ├── STATUS.md       # 完整进度日志（六轮，原样保留）
-│   ├── TESTED.md       # 负面结果账本（含社区已做的扫描）
+│   ├── tested.md       # 负面结果账本（含社区已做的扫描）
 │   ├── DIRECTIONS.md   # 所有试过的方向逐条清单
-│   └── SOURCES.md      # 原文/社区/链上参考资料
+│   ├── SOURCES.md      # 原文/社区/链上参考资料
+│   └── conversation-log.md   # 整个研究过程的完整对话记录（已抹去个人凭据）
 └── research/
     ├── *.py            # 35 个扫描脚本（见下表）
     ├── article.txt / body.txt / fulltext.txt / text_hp.txt / words.txt / rss*.txt   # 6 种分词
     ├── article.html / snap2019.html / reddit.json / txs.json / s1-s3.json
     ├── img/            # 文中 11 张配图
-    └── logs/           # 各轮扫描日志
+    ├── logs/           # 各轮扫描日志
+    ├── community/      # 社区仓库快照（mpp112/Wealth_in_Poetry）
+    ├── reference/      # 参考仓库快照（floflo777/open-crypto-puzzles）
+    ├── checkpoints/    # 第 7 轮 nfull / n2scan 的进度标记（tar.gz）
+    └── scratch/        # 研究中抓取/生成的临时数据（搜索快照、候选 JSON 等）
 ```
 
-> 体积巨大的候选池文件（`*.survivors.txt`、`*.s5.txt`，单个 9–205 MB，合计约 1 GB）
-> 没有进仓库——它们是"通过 BIP39 校验和但派生后 0 命中"的中间产物，结论已记在上表和日志里。
-> 需要的话可以在本地重跑脚本生成。
+> 中间候选池（`*.survivors.txt`、`*.s5.txt`，原始合计约 1.2 GB）以 gzip 形式放在 `data/`，
+> 压缩后约 68 MB，逐文件的行数 / 大小 / sha256 见 `data/README.md`。
+> 它们是"通过 BIP39 校验和但派生后 0 命中"的产物，也可以按脚本在本地重跑生成。
 
 ### 脚本速查
 
@@ -166,4 +172,5 @@ master, m/0, compressed/uncompressed), sliding windows, sentence/paragraph base 
 hash-byte mappings, 200+ candidate numeric sources and many non-arithmetic rules: **zero hits**.
 Both published examples are confirmed demonstrations, not the key. The remaining space is
 non-arithmetic rules and 24-word/passphrase paths — not more hashing power.
-All scripts, logs and data (minus ~1 GB of intermediate survivor dumps) are in this repository.
+All scripts, logs and data are in this repository; the ~1.2 GB of intermediate candidate dumps
+are included gzip-compressed under `data/` (about 68 MB, with sha256 manifest).
