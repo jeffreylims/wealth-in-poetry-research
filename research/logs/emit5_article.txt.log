@@ -1,0 +1,15 @@
+article.txt 2512 tasks 126
+progress 0 / 126 combos 38880 chk 2397
+progress 10 / 126 combos 136968 chk 8533
+progress 20 / 126 combos 180616 chk 11208
+progress 30 / 126 combos 320596 chk 19731
+progress 40 / 126 combos 355888 chk 21966
+progress 50 / 126 combos 619120 chk 38126
+progress 60 / 126 combos 690172 chk 42518
+progress 70 / 126 combos 790156 chk 48802
+progress 80 / 126 combos 910996 chk 56353
+progress 90 / 126 combos 1423060 chk 88151
+progress 100 / 126 combos 4771912 chk 296909
+progress 110 / 126 combos 6438664 chk 401439
+progress 120 / 126 combos 7057000 chk 440312
+DONE article.txt combos 7215400 checksum 450169 out article.txt.s5.txt

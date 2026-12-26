@@ -1,0 +1,17 @@
+body.txt 2444 tasks 141
+progress 0 / 141 combos 20736 chk 1294
+progress 10 / 141 combos 332640 chk 20696
+progress 20 / 141 combos 338072 chk 21013
+progress 30 / 141 combos 377240 chk 23415
+progress 40 / 141 combos 420416 chk 26112
+progress 50 / 141 combos 461136 chk 28821
+progress 60 / 141 combos 504987 chk 31498
+progress 70 / 141 combos 641899 chk 40120
+progress 80 / 141 combos 697987 chk 43716
+progress 90 / 141 combos 1725253 chk 107855
+progress 100 / 141 combos 1860519 chk 116323
+progress 110 / 141 combos 2711415 chk 169430
+progress 120 / 141 combos 2825775 chk 176504
+progress 130 / 141 combos 3051015 chk 190379
+progress 140 / 141 combos 3815259 chk 238262
+DONE body.txt combos 3815259 checksum 238262 out body.txt.survivors.txt

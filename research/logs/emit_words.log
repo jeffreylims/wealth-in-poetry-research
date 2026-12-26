@@ -1,0 +1,10 @@
+words.txt 2507 tasks 74
+progress 0 / 74 combos 3456 chk 194
+progress 10 / 74 combos 75048 chk 4562
+progress 20 / 74 combos 94504 chk 5751
+progress 30 / 74 combos 114280 chk 7029
+progress 40 / 74 combos 141616 chk 8691
+progress 50 / 74 combos 1597792 chk 99635
+progress 60 / 74 combos 1953960 chk 122033
+progress 70 / 74 combos 2083680 chk 130144
+DONE words.txt combos 2164896 checksum 135191 out words.txt.survivors.txt

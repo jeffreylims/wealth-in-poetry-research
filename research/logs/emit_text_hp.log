@@ -1,0 +1,16 @@
+text_hp.txt 2393 tasks 131
+progress 0 / 131 combos 36864 chk 2246
+progress 10 / 131 combos 87360 chk 5402
+progress 20 / 131 combos 96336 chk 6014
+progress 30 / 131 combos 166128 chk 10452
+progress 40 / 131 combos 204168 chk 12931
+progress 50 / 131 combos 301608 chk 19033
+progress 60 / 131 combos 366180 chk 22975
+progress 70 / 131 combos 434676 chk 27208
+progress 80 / 131 combos 579852 chk 36372
+progress 90 / 131 combos 831724 chk 52147
+progress 100 / 131 combos 1002732 chk 62647
+progress 110 / 131 combos 1724748 chk 107857
+progress 120 / 131 combos 3223308 chk 201715
+progress 130 / 131 combos 4137804 chk 259306
+DONE text_hp.txt combos 4137804 checksum 259306 out text_hp.txt.survivors.txt

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.survivors.txt
+*.s5.txt
+n2done/
+nfdone/
+*.部分
+.DS_Store
