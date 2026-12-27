@@ -1,0 +1,9 @@
+target h160 = c6233aeb3a50a70b82fcd88d69b5f1a3ec6e355a
+alpha 566 词 9105 短语
+num 573 词 7911 短语
+总短语 17016
+4000/17016 10s hits=0
+8000/17016 21s hits=0
+12000/17016 31s hits=0
+16000/17016 41s hits=0
+=== CROSS DONE 17016短语x3目的x2链x6idx hash160 命中0 44s ===
