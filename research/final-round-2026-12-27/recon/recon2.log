@@ -1,0 +1,36 @@
+===== Wayback CDX 作者/文章 =====
+
+medium.com/@onesourgrape* [503] 快照0
+
+medium.com/@Trithemius* [503] 快照0
+
+medium.com/@sharonphilippe* [503] 快照0
+
+medium.com/coinmonks/securing-bitcoin-seed-phrases-in-stories-d8eb43a02254* [503] 快照0
+
+===== 2019 文章最早快照 =====
+snapshot: None
+
+===== Reddit 存档 pullpush =====
+--- OneSourGrape [200]
+   {"data":[],"metadata":{"query_str":"'onesourgrape'","lang_id":"regex"},"error":null}
+--- "Securing Wealth in Poetry" [200]
+  r/Bitcoin | Securing Wealth in Poetry – Coinmonks – Medium https://reddit.com/r/Bitcoin/comments/aphdwv/securing_wealth_in_poetry_coinmonks_medium/
+--- 1K4ezpLybootYF23TM4a8Y4NyP7auysnRo [200]
+  r/CryptoCurrency | Reminder: The bounty from coinmonks post in 2019 still hasn't been found. There is 0.03 BT https://reddit.com/r/CryptoCurrency/comments/lw5z8d/reminder_the_bounty_from_coinmonks_post_in_2019/
+
+===== Bitcointalk 直连 =====
+
+--- bitcointalk-search [503] 91B ---
+  命中关键词次数: 0
+  TEXT: upstream connect error or disconnect/reset before headers. reset reason: connection timeout
+
+===== r.jina.ai 只读代理兜底 =====
+--- jina-reddit [503] 91B
+    upstream connect error or disconnect/reset before headers. reset reason: connection timeout
+--- jina-bct [503] 91B
+    upstream connect error or disconnect/reset before headers. reset reason: connection timeout
+--- jina-medium [503] 91B
+    upstream connect error or disconnect/reset before headers. reset reason: connection timeout
+
+DONE
