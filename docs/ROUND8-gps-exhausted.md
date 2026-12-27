@@ -77,3 +77,26 @@ python3 gps_sweep_fixed.py      # 3,335 窗口，4,165,148 条短语，约 40 �
 python3 gps_sweep_fixed_hi.py   # 673 窗口，130,936,191 条短语，约 24 小时
 ```
 断点目录：`gpsdone_fixed/`（已完成，含 `skip` 标记）、`gpsdone_fixed_hi/`（补跑中）。
+
+## 追加发现：`scan_step.py`（等步长法）同样被漏了两件事
+
+复核 `research/scan_step.py` 源码后确认：
+
+1. **只跑了 `words.txt` 一种分词**，其余 6 种分词 + 2 种 tokenizer 从没跑过；
+2. **`off` 只有 `{0,1}`**。而 1-based 位置映射的正确对齐是 `off = -1`（位置 p → 索引 p-1）。对 S≥3 而言，`off=-1` 与 `off∈{0,1}` 是**完全不同的 12 个块**，不是平移能覆盖的。
+
+也就是说：等步长分支此前只在一个词流、两种对齐上做过结论，覆盖面远小于记录里写的。
+
+修正版 `research/scan_step_fixed.py`：
+- 15 条词流（7 分词 × ts/tr 两种 tokenizer + 2019 原版）；
+- `off ∈ {-1, 0, 1}`（把 1-based 正确对齐补上）；
+- `S = 10..220`（S<10 时 12 个块互相重叠，组合空间不可穷尽；S>220 时块放不进正文）；
+- 块内单位数字 d∈0..9，先判 BIP39 校验和再派生 BIP44 `m/44'/0'/0'/0/0`。
+
+状态：**后台运行中**（与 `gps_sweep_fixed_hi.py` 争 2 核，优先级更低）。
+
+## 另外两条顺手排除
+
+- **文章里的「示例私钥」** `E9873D79C6D87DC0FB6A5778633389F4453213303DA61F20BD67FC233AA33262` 派生地址 `19GuvDvMMUZ8vq84wT79fvnvhMd5MnfTkR`（压缩）/ `1CC3X2gu58d6wXUWMffpuzN9JAfTUWu4Kj`（非压缩），**不是目标**。它是 Bitcoin Wiki 上公开的教学用示例私钥，不是被藏起来的真私钥。
+- **文章正文明写的引导句**：`If you've read this far, you've read every word required to access a wallet with .03 BTC.`
+  → 这句排除了「钥匙材料在文章之外」。所以电话/贪心递增法缺的那串数字，要么以**文字形式**（`forty` / `eighteen` / `fifty` / `two hundred and twenty-one`）出现在正文里，要么就不在正文里 —— 而正文里 11 个数字词按位置读出来是 `6,18,2,5,5,1,4,1000,2,3,10`，同样不构成合法位置串（已并入下面的统计）。
