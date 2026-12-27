@@ -6,3 +6,8 @@ n2done/
 nfdone/
 *.部分
 .DS_Store
+gpsdone/
+gpsdone2/
+gpsdone_fixed/
+gpsdone_fixed2/
+origd/
